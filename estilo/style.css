@@ -48,7 +48,7 @@ header > p{
     font-family: var(--font-padrao);
     color: white;
     margin: auto;
-    margin-bottom: 30px;
+    padding-bottom: 50px;
     padding-left: 10px;
     padding-right: 10px;
     max-width: 600px;
